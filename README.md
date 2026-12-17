@@ -1,3 +1,9 @@
+![Reactivity Advantage Index · NFL Big Data Bowl 2026](./docs/assets/readme-masthead.svg)
+
+An analytics submission that studies player movement while the ball is in flight.
+
+---
+
 # NFL Big Data Bowl 2026 - Reactivity Advantage Index (RAI)
 
 ## 🏆 Competition Submission - Analytics Track
